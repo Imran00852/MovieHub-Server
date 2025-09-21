@@ -1,6 +1,6 @@
-import { Movie } from "../models/Movie.js";
-import { Vote } from "../models/Vote.js";
-import { Comment } from "../models/Comment.js";
+import { Movie } from "../models/movie.js";
+import { Vote } from "../models/vote.js";
+import { Comment } from "../models/comment.js";
 
 export const createMovie = async (req, res) => {
   try {

@@ -1,5 +1,5 @@
-import { Movie } from "../models/movie.js";
-import { Vote } from "../models/vote.js";
+import { Movie } from "../models/Movie.js";
+import { Vote } from "../models/Vote.js";
 
 export const voteAMovie = async (req, res) => {
   try {

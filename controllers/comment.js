@@ -1,5 +1,5 @@
-import { Movie } from "../models/movie.js";
-import { Comment } from "../models/comment.js";
+import { Movie } from "../models/Movie.js";
+import { Comment } from "../models/Comment.js";
 
 export const createComment = async (req, res) => {
   try {
